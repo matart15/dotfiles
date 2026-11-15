@@ -47,3 +47,9 @@ The tracked configuration is `starship/starship.toml`; the path formatter is
 (Homebrew on macOS, the official user-local installer on Linux, `pkg` on FreeBSD).
 Run the existing setup in order: `./dotsetup.sh`, then `./xxenv_setup.sh`.
 Starship starts from `zsh/zsh.after/starship.zsh` when installed.
+
+The prompt displays a local `HH:MM:SS` timestamp before the abbreviated path.
+During SSH sessions (`SSH_CONNECTION` or `SSH_TTY`), it also displays
+`ssh:<hostname>` before the path; locally, the host label stays hidden.
+The Starship format references named custom modules as `${custom.ssh}` and
+`${custom.path}` to avoid displaying duplicate paths or literal module suffixes.

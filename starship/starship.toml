@@ -1,5 +1,17 @@
 add_newline = false
-format = '$custom$git_branch$git_status$character'
+format = '$time${custom.ssh}${custom.path}$git_branch$git_status$character'
+
+[time]
+disabled = false
+time_format = '%H:%M:%S'
+style = 'dimmed white'
+format = '[$time]($style) '
+
+[custom.ssh]
+when = 'test -n "$SSH_CONNECTION$SSH_TTY"'
+command = 'hostname -s'
+style = 'bold cyan'
+format = '[ssh:$output]($style) '
 
 [custom.path]
 when = 'true'
