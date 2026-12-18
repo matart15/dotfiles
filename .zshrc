@@ -11,11 +11,11 @@ PROMPT='%{$fg[yellow]%}[%~]'$'\n''%(?.%{$fg[green]%}\(^o^%)/.%{$fg[red]%}/(^o^%)
 
 REPORTTIME=3
 
-ulimit -c unlimited
-ulimit -n 10240
+ulimit -c unlimited 2>/dev/null || true
+ulimit -n 10240 2>/dev/null || true
 
-if [ $TERM = "screen" ]; then
-  preexec () {
+if [ "$TERM" = "screen" ]; then
+  preexec () {
     echo -ne "\ek${1%% *}\e\\"
   }
 fi
