@@ -1,5 +1,5 @@
 if [ -d ~/.local ]; then
-  for script (~/.local/*(N.)) source "$script"
+  for script (~/.local/*.(sh|zsh)(N.)) source "$script"
 fi
 
 # Check for Homebrew on Mac (Apple Silicon) or Linux
