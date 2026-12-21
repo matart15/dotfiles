@@ -69,3 +69,16 @@ export PATH="/Users/matar/.antigravity/antigravity/bin:$PATH"
 
 # Added by Antigravity
 export PATH="/Users/matar/.antigravity/antigravity/bin:$PATH"
+
+# Added by Antigravity
+export PATH="/Users/matar/.antigravity/antigravity/bin:$PATH"
+
+# Unity CLI
+. "/Users/matar/.unity/env"
+
+# Added by Antigravity IDE
+export PATH="/Users/matar/.antigravity-ide/antigravity-ide/bin:$PATH"
+
+
+# Added by Antigravity CLI installer
+export PATH="/Users/matar/.local/bin:$PATH"

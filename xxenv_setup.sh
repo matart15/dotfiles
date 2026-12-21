@@ -95,7 +95,7 @@ npm i -g nps yarn
 nps completion $HOME/dotfiles/zsh/zsh.after/nps.zsh >!
 
 # make OSX dock appear faster
-if [ "$OS" == "Mac" ]; then
+if [ "$OS" = "Mac" ]; then
   defaults write com.apple.dock autohide-delay -float 0; killall Dock;
   defaults write com.apple.dock autohide-time-modifier -int 0; killall Dock
 fi
