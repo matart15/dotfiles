@@ -1,0 +1,39 @@
+add_newline = false
+format = '$time${custom.ssh}${custom.path}$git_branch$git_status$character'
+
+[time]
+disabled = false
+time_format = '%H:%M:%S'
+style = 'dimmed white'
+format = '[$time]($style) '
+
+[custom.ssh]
+when = 'test -n "$SSH_CONNECTION$SSH_TTY"'
+command = 'hostname -s'
+style = 'bold cyan'
+format = '[ssh:$output]($style) '
+
+[custom.path]
+when = 'true'
+command = 'bash "$HOME/dotfiles/starship/starship-path.sh"'
+format = '$output'
+unsafe_no_escape = true
+
+[git_branch]
+style = 'bold 76'
+format = ' [$branch]($style)'
+
+[git_status]
+ahead = ' [⇡${count}](76)'
+behind = ' [⇣${count}](76)'
+diverged = ' [⇣${behind_count}⇡${ahead_count}](76)'
+format = '($ahead_behind$stashed$staged$modified$untracked$conflicted)'
+stashed = ' [*${count}](76)'
+staged = ' [+${count}](76)'
+modified = ' [!${count}](178)'
+untracked = ' [?${count}](76)'
+conflicted = ' [~${count}](196)'
+
+[character]
+success_symbol = ' [❯](bold green)'
+error_symbol = ' [❯](bold red)'
