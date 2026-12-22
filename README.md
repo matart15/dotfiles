@@ -1,5 +1,8 @@
 # dotfiles
 
+> **Scope:** Personal shell and editor configuration symlinks only (`./dotsetup.sh`).
+> Company/Specdest developer onboarding is handled separately by `devkit init` — do not add company secrets, infra, or app setup here. `brewfile.sh` and `xxenv_setup.sh` are optional personal utilities.
+
 ## Install
 
 ### Homebrew
