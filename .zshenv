@@ -23,4 +23,3 @@ export PAGER='less'
 export LESS='-R -g -j10 --no-init --quit-if-one-screen'
 
 disable r
-export SLM_ALLOWED_HOSTS=matar-macmini6-1.tail9eceed.ts.net
